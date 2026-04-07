@@ -1,0 +1,7 @@
+# robots.txt — Apartman Čaroban Pogled
+# https://www.carobanpogled.rs/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.carobanpogled.rs/sitemap.xml
